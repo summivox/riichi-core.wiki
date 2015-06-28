@@ -61,9 +61,7 @@ Other categories:
 *   `/[19][mps]|[1-7]z/` __Yaochuupai__ {么九牌, 幺九牌, terminals and honors}
 
 Note:
-*   For winds, `/[1-4]z/` is the canonical shorthand, while `/[eswn]/` are the corresponding meanings and convenience shorthands
-*   For dragons, `/[5-7]z/` is the canonical shorthand, while `/[bgr]/` are the corresponding meaning and convenience shorthands
-
+*   `/[1-7]z/` are the canonical shorthands; capital letters `/[ESWNBGRPFCDHT]/`are permitted alternative shorthands.
 
 # References
 
