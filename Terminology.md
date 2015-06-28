@@ -15,10 +15,11 @@ The main policy for choosing canonical term:
 
 *   __Pai__ {牌, hai, tile}
     *   __Tehai__ {手牌, hand}
+        *   __Juntehai__ {純手牌, concealed part of hand}
     *   __Dora__ {ドラ, bonus tile}
 *   __Mentsu__ {面子, meld}
     *   __Shuntsu__ {順子, run}
-    *   __Kootsu__ {刻子, triplet}
+    *   __Koutsu__ {刻子, triplet}
         *   __Minko__ {明刻, open triplet}
         *   __Anko__ {暗刻, concealed triplet}
     *   __Kantsu__ {槓子, quad}
@@ -31,7 +32,7 @@ The main policy for choosing canonical term:
         *   __Daiminkan__ {大明槓, (make) open quad}
         *   __Kakan__ {加槓, (make) added open quad}
         *   __Ankan__ {暗槓, (make) concealed quad}
-*   __Menzen__ {門前, concealed hand}
+*   __Menzen__ {門前, fully concealed hand}
 
 
 ## Pai
@@ -65,5 +66,12 @@ Note:
 
 # References
 
+*   https://ja.wikipedia.org/wiki/麻雀
 *   https://ja.wikipedia.org/wiki/麻雀牌
+*   https://ja.wikipedia.org/wiki/麻雀のルール
+*   https://ja.wikipedia.org/wiki/手牌
+*   https://ja.wikipedia.org/wiki/面子
+*   https://ja.wikipedia.org/wiki/副露
+*   https://ja.wikipedia.org/wiki/槓
+*   https://ja.wikipedia.org/wiki/麻雀用語一覧
 *   https://en.wikipedia.org/wiki/Mahjong_tiles
