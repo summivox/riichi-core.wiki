@@ -1,6 +1,11 @@
 # Introduction
 
-Since there are so many confusing ways to refer to the same thing in the Riichi Mahjong game, there is potential for confusion in both code and API of the game engine. This document lists all canonical terms used in the game engine, as well as their equivalent terms (in curly braces), shorthands, and internal representations (in inline code blocks) when applicable.
+There are many equivalent yet confusing ways to refer to the same thing in the Riichi Mahjong game: Japanese Katakana/Romaji/Kanji with both Chinese-inspired and native pronunciations, Chinese (Traditional), and various English terms of Japanese and Chinese origin. On top of this, we wish to have shorthands compatible with [Tenhou notations][tenhou2] to be used in API, even as internal representation. Additionally, this project follows the [Robustness Principle][robust], which means the API should be tolerant in what it accepts. All these call for a consistent terminology system.
+
+[robust]: https://en.wikipedia.org/wiki/Robustness_principle
+[tenhou2]: http://tenhou.net/2/
+
+This document lists all canonical terms (bold) and shorthands (in code blocks) adopted in this project, as well as their commonly-used equivalent terms and shorthands (in curly braces).
 
 The main policy for choosing canonical term:
 *   Prefer original Japanese term (from Wikipedia) written in full Romaji
@@ -8,39 +13,42 @@ The main policy for choosing canonical term:
 
 # General
 
-* Pai {牌, hai, tile}
+* __Pai__ {牌, hai, tile}
 
 
 ## Pai
 
-Standard Hierarchy:
-*   Shuupai {数牌, suupai, numerals, suites} : `/[0-9][mps]/`
-    *   Wanzu {萬子, manzu, characters} : `/[0-9]m/`
-    *   Pinzu {筒子, cookies, dots, circles} : `/[0-9]p/`
-    *   Souzu {索子, bamboos, bars} : `/[0-9]s/` 
-*   Tsuupai {字牌, jihai, honors} : `/[1-7]z|[ESWNBGReswnbgr]/`
-    *   Fonpai {風牌, kazehai, winds} : `/[1-4z]|[ESWNeswn]/`
-        *   Chanfonpai {圏/荘/場風牌, bakazehai, prevailing/round wind}
-        *   Menfonpai {門/自風牌, jikazehai, seat wind}
-    *   Sangenpai {三元牌, dragons} : `/[5-7]z|[BGRbgr]/`
-        *   Haku {白板, shiro, white, blue} : `/5z|[Bb]/`
-        *   Hatsu {緑發, green} : `/6z|[Gg]/`
-        *   
+Main hierarchy:
+*   `/[0-9][mps]/` __Shuupai__ {数牌, suupai, numerals, suites}
+    *   `/[0-9]m/` __Wanzu__ {萬子, manzu, man, characters}
+    *   `/[0-9]p/` __Pinzu__ {筒子, pin, cookies, dots, circles}
+    *   `/[0-9]s/` __Souzu__ {索子, sou, bamboos, bars}
+    *   `/0[mps]/` __akahai__ {赤牌, 赤ドラ, akadora} : denotes red 5 of the same suite
+    *   `/[02-8][mps]/` __Chunchanpai__ {中張牌, non-terminals}
+    *   `/[19][mps]/` __Raotoupai__ {老頭牌, routouhai, terminals}
+*   `/[1-7]z|[eswnbgr]/` __Tsuupai__ {字牌, jihai, honors}
+    *   `/[1-4z]|[eswn]/` __Fonpai__ {風牌, kazehai, winds}
+        *   `/1z|e/` __Ton__ {東, higashi, east}
+        *   `/2z|s/` __Nan__ {南, minami, south}
+        *   `/3z|w/` __Shaa__ {西, nishi, west}
+        *   `/4z|n/` __Peii__ {北, kita, north}
+        *   __Chanfonpai__ {圏/荘/場風牌, bakazehai, prevailing/round wind}
+        *   __Menfonpai__ {門/自風牌, jikazehai, seat wind}
+    *   `/[5-7]z|[bgr]/` __Sangenpai__ {三元牌, dragons}
+        *   `/5z|b/` __Haku__ {白板, shiro, white, blue, frame}
+        *   `/6z|g/` __Hatsu__ {緑發, green}
+        *   `/7z|r/` __Chun__ {紅中, red}
+
+Other categories:
+*   `/[19][mps]|[1-7]z/ __Yaochuupai__ {么九牌, 幺九牌, terminals and honors}
 
 Note:
-*   For winds, `/[1-4]z/` is the canonical internal representation, while ESWN (1=east, 2=south, 3=west, 4=north; in this order) are the corresponding meanings and 
-*   
+*   For winds, `/[1-4]z/` is the canonical shorthand, while `/[eswn]/` are the corresponding meanings and convenience shorthands
+*   For dragons, `/[5-7]z/` is the canonical shorthand, while `/[bgr]/` are the corresponding meaning and convenience shorthands
 
-Other important concepts:
-*   
-
-
-
-*   Raotoupai {routouhai} : `/[19][mps]/`
-*   Yaochupai
 
 
 # References
 
-https://ja.wikipedia.org/wiki/麻雀牌
-https://en.wikipedia.org/wiki/Mahjong_tiles
+*   https://ja.wikipedia.org/wiki/麻雀牌
+*   https://en.wikipedia.org/wiki/Mahjong_tiles
