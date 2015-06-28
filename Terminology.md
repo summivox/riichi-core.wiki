@@ -31,6 +31,7 @@ The main policy for choosing canonical term:
         *   __Daiminkan__ {大明槓, (make) open quad}
         *   __Kakan__ {加槓, (make) added open quad}
         *   __Ankan__ {暗槓, (make) concealed quad}
+*   __Menzen__ {門前, concealed hand}
 
 
 ## Pai
