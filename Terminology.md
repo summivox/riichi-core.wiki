@@ -25,7 +25,7 @@ The main policy for choosing canonical term:
         *   __Minkan__ {明槓, open quad}
         *   __Ankan__ {暗槓, concealed quad}
 *   __Fuuro__ {副露, open meld}
-    *   __chii__ {吃, チー, make run}
+    *   __Chii__ {吃, チー, make run}
     *   __Pon__ {碰, ポン, make triplet}
     *   __Kan__ {槓, カン, make quad}
         *   __Daiminkan__ {大明槓, (make) open quad}
