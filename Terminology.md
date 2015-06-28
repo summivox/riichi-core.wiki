@@ -20,7 +20,7 @@ The main policy for choosing canonical term:
 
 Main hierarchy:
 *   `/[0-9][mps]/` __Shuupai__ {数牌, suupai, numerals, suites}
-    *   `/[0-9]m/` __Wanzu__ {萬子, manzu, man, characters}
+    *   `/[0-9]m/` __Manzu__ {萬子, man, characters}
     *   `/[0-9]p/` __Pinzu__ {筒子, pin, cookies, dots, circles}
     *   `/[0-9]s/` __Souzu__ {索子, sou, bamboos, bars}
     *   `/0[mps]/` __Akahai__ {赤牌, 赤ドラ, akadora} : denotes red 5 of the same suite
