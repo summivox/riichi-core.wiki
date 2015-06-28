@@ -14,9 +14,23 @@ The main policy for choosing canonical term:
 # General
 
 *   __Pai__ {牌, hai, tile}
-*   __Dora__ {ドラ, bonus tile}
-
-
+    *   __Tehai__ {手牌, hand}
+    *   __Dora__ {ドラ, bonus tile}
+*   __Mentsu__ {面子, meld}
+    *   __Shuntsu__ {順子, run}
+    *   __Kootsu__ {刻子, triplet}
+        *   __Minko__ {明刻, open triplet}
+        *   __Anko__ {暗刻, concealed triplet}
+    *   __Kantsu__ {槓子, quad}
+        *   __Minkan__ {明槓, open quad}
+        *   __Ankan__ {暗槓, concealed quad}
+*   __Fuuro__ {副露, open meld}
+    *   __chii__ {吃, チー, make run}
+    *   __Pon__ {碰, ポン, make triplet}
+    *   __Kan__ {槓, カン, make quad}
+        *   __Daiminkan__ {大明槓, (make) open quad}
+        *   __Kakan__ {加槓, (make) added open quad}
+        *   __Ankan__ {暗槓, (make) concealed quad}
 ## Pai
 
 Main hierarchy:
