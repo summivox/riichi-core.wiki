@@ -35,10 +35,10 @@ Main hierarchy:
         *   `/4z|N/` __Peii__ {北, kita, north}
         *   __Chanfonpai__ {圏/荘/場風牌, bakazehai, prevailing/round wind}
         *   __Menfonpai__ {門/自風牌, jikazehai, seat wind}
-    *   `/[5-7]z|[BGRPFCDHT]/` __Sangenpai__ {三元牌, dragons}
+    *   `/[5-7]z|[BGRPFCDHTZ]/` __Sangenpai__ {三元牌, dragons}
         *   `/5z|[BPD]/` __Haku__ {白板, shiro, white, blue, frame}
         *   `/6z|[GFH]/` __Hatsu__ {緑發, green}
-        *   `/7z|[RCT]/` __Chun__ {紅中, red}
+        *   `/7z|[RCTZ]/` __Chun__ {紅中, red}
 
 Other categories:
 *   `/[19][mps]|[1-7]z/` __Yaochuupai__ {么九牌, 幺九牌, terminals and honors}
@@ -46,7 +46,6 @@ Other categories:
 Note:
 *   For winds, `/[1-4]z/` is the canonical shorthand, while `/[eswn]/` are the corresponding meanings and convenience shorthands
 *   For dragons, `/[5-7]z/` is the canonical shorthand, while `/[bgr]/` are the corresponding meaning and convenience shorthands
-
 
 
 # References
