@@ -17,6 +17,9 @@ The main policy for choosing canonical term:
     *   __Tehai__ {手牌, hand}
         *   __Juntehai__ {純手牌, concealed part of hand}
     *   __Dora__ {ドラ, bonus tile}
+        *   __Ura~__ {裏ドラ, hidden dora}
+        *   __Kan~__ {槓ドラ, dora revealed by quad}
+        *   __~hyoujihai__ {ドラ表示牌, dora indicator}
 *   __Mentsu__ {面子, meld}
     *   __Shuntsu__ {順子, run}
     *   __Koutsu__ {刻子, triplet}
