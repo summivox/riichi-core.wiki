@@ -40,7 +40,7 @@ Main hierarchy:
         *   `/7z|r/` __Chun__ {紅中, red}
 
 Other categories:
-*   `/[19][mps]|[1-7]z/ __Yaochuupai__ {么九牌, 幺九牌, terminals and honors}
+*   `/[19][mps]|[1-7]z/` __Yaochuupai__ {么九牌, 幺九牌, terminals and honors}
 
 Note:
 *   For winds, `/[1-4]z/` is the canonical shorthand, while `/[eswn]/` are the corresponding meanings and convenience shorthands
