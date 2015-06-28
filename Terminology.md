@@ -13,7 +13,8 @@ The main policy for choosing canonical term:
 
 # General
 
-* __Pai__ {牌, hai, tile}
+*   __Pai__ {牌, hai, tile}
+*   __Dora__ {ドラ, dora, bonus tile}
 
 
 ## Pai
