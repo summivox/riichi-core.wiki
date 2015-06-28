@@ -27,18 +27,18 @@ Main hierarchy:
     *   `/0[mps]/` __Akahai__ {赤牌, 赤ドラ, akadora} : denotes red 5 of the same suite
     *   `/[02-8][mps]/` __Chunchanpai__ {中張牌, non-terminals}
     *   `/[19][mps]/` __Raotoupai__ {老頭牌, routouhai, terminals}
-*   `/[1-7]z|[eswnbgr]/` __Tsuupai__ {字牌, jihai, honors}
-    *   `/[1-4z]|[eswn]/` __Fonpai__ {風牌, kazehai, winds}
-        *   `/1z|e/` __Ton__ {東, higashi, east}
-        *   `/2z|s/` __Nan__ {南, minami, south}
-        *   `/3z|w/` __Shaa__ {西, nishi, west}
-        *   `/4z|n/` __Peii__ {北, kita, north}
+*   `/[1-7]z|[ESWNBGR]/` __Tsuupai__ {字牌, jihai, honors}
+    *   `/[1-4z]|[ESWN]/` __Fonpai__ {風牌, kazehai, winds}
+        *   `/1z|E/` __Ton__ {東, higashi, east}
+        *   `/2z|S/` __Nan__ {南, minami, south}
+        *   `/3z|W/` __Shaa__ {西, nishi, west}
+        *   `/4z|N/` __Peii__ {北, kita, north}
         *   __Chanfonpai__ {圏/荘/場風牌, bakazehai, prevailing/round wind}
         *   __Menfonpai__ {門/自風牌, jikazehai, seat wind}
-    *   `/[5-7]z|[bgr]/` __Sangenpai__ {三元牌, dragons}
-        *   `/5z|b/` __Haku__ {白板, shiro, white, blue, frame}
-        *   `/6z|g/` __Hatsu__ {緑發, green}
-        *   `/7z|r/` __Chun__ {紅中, red}
+    *   `/[5-7]z|[BGR]/` __Sangenpai__ {三元牌, dragons}
+        *   `/5z|B/` __Haku__ {白板, shiro, white, blue, frame}
+        *   `/6z|G/` __Hatsu__ {緑發, green}
+        *   `/7z|R/` __Chun__ {紅中, red}
 
 Other categories:
 *   `/[19][mps]|[1-7]z/` __Yaochuupai__ {么九牌, 幺九牌, terminals and honors}
