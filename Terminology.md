@@ -23,7 +23,7 @@ Main hierarchy:
     *   `/[0-9]m/` __Wanzu__ {萬子, manzu, man, characters}
     *   `/[0-9]p/` __Pinzu__ {筒子, pin, cookies, dots, circles}
     *   `/[0-9]s/` __Souzu__ {索子, sou, bamboos, bars}
-    *   `/0[mps]/` __akahai__ {赤牌, 赤ドラ, akadora} : denotes red 5 of the same suite
+    *   `/0[mps]/` __Akahai__ {赤牌, 赤ドラ, akadora} : denotes red 5 of the same suite
     *   `/[02-8][mps]/` __Chunchanpai__ {中張牌, non-terminals}
     *   `/[19][mps]/` __Raotoupai__ {老頭牌, routouhai, terminals}
 *   `/[1-7]z|[eswnbgr]/` __Tsuupai__ {字牌, jihai, honors}
