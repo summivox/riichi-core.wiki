@@ -20,6 +20,8 @@ The main policy for choosing canonical term:
         *   __Ura~__ {裏ドラ, hidden dora}
         *   __Kan~__ {槓ドラ, dora revealed by quad}
         *   __~hyoujihai__ {ドラ表示牌, dora indicator}
+    *   __Tsumo__ {自摸, self draw (tile)}
+    *   __Dahai__ {打牌, discard (tile)}
 *   __Mentsu__ {面子, meld}
     *   __Shuntsu__ {順子, run}
     *   __Koutsu__ {刻子, triplet}
